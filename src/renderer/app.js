@@ -1,6 +1,6 @@
 const EXAM_SETTINGS = {
-  questionCount: 90,
-  durationMinutes: 90,
+  questionCount: 60,
+  durationMinutes: 120,
 };
 
 const state = {
@@ -240,7 +240,7 @@ function renderNavigator() {
 
   if (!questions.length) {
     elements.navigatorCaption.textContent = state.mode === 'exam'
-      ? 'Start a simulator session to generate a random 90-question exam.'
+      ? 'Start a simulator session to generate a random 60-question exam.'
       : 'Loading questions.';
     return;
   }
@@ -305,7 +305,7 @@ function renderTopControls() {
 
   elements.modeDescription.textContent = state.mode === 'practice'
     ? 'Practice mode shows the full extracted bank with instant scoring, explanations, and image-backed questions.'
-    : 'Exam simulator uses CompTIA Server+ SK0-005 official timing: maximum 90 questions in 90 minutes.';
+    : 'Exam simulator uses Microsoft MD-102 official timing: maximum 60 questions in 120 minutes.';
 
   elements.resetProgress.hidden = state.mode !== 'practice';
   elements.startExam.hidden = state.mode !== 'exam' || examRunning;
@@ -409,10 +409,10 @@ function renderQuestion() {
     elements.sessionLabel.textContent = state.mode === 'practice' ? 'Practice Bank' : 'Exam Simulator';
     elements.questionTitle.textContent = state.mode === 'practice' ? 'Loading question bank...' : 'Ready to start a timed exam';
     elements.questionPosition.textContent = 'Question 0 / 0';
-    elements.selectionMode.textContent = 'Official target: 90 questions / 90 minutes';
+    elements.selectionMode.textContent = 'Official target: 60 questions / 120 minutes';
     elements.questionText.textContent = state.mode === 'practice'
       ? 'The extracted questions are still loading.'
-      : 'Start the simulator to pull a random 90-question exam from your local database.';
+      : 'Start the simulator to pull a random 60-question exam from your local database.';
     renderImages(elements.questionMedia, [], 'Question image');
     elements.optionsList.innerHTML = '';
     elements.prevButton.disabled = true;

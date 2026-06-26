@@ -1,16 +1,16 @@
-# Server+ Exam Prep
+# MD-102 Exam Prep
 
-Desktop CompTIA Server+ study app built with Electron. It supports two workflows:
+Desktop Microsoft MD-102 Endpoint Administrator study app built with Electron. It supports two workflows:
 
 - Practice mode: browse the full extracted bank, answer immediately, and review explanations.
-- Exam simulator: generate a random timed exam using the official CompTIA Server+ SK0-005 profile of up to 90 questions in 90 minutes.
+- Exam simulator: generate a random timed exam using the official Microsoft MD-102 profile of up to 60 questions in 120 minutes.
 
 ## Download
 
 | Package | Link |
 |---------|------|
-| Portable app | [Download ServerPlusExamPrep-Portable.exe](https://github.com/albertje8118/server-plus-exam-prep/releases/latest/download/ServerPlusExamPrep-Portable.exe) |
-| Installer | [Download ServerPlusExamPrep-Setup.exe](https://github.com/albertje8118/server-plus-exam-prep/releases/latest/download/ServerPlusExamPrep-Setup.exe) |
+| Portable app | [Download MD102ExamPrep-Portable.exe](https://github.com/albertje8118/md-102-exam-prep/releases/latest/download/MD102ExamPrep-Portable.exe) |
+| Installer | [Download MD102ExamPrep-Setup.exe](https://github.com/albertje8118/md-102-exam-prep/releases/latest/download/MD102ExamPrep-Setup.exe) |
 
 End users do not need Node.js, Python, SQLite, or any other prerequisite. Both the portable build and the NSIS installer bundle the Electron runtime, the SQLite database, and extracted question images.
 
@@ -18,9 +18,9 @@ End users do not need Node.js, Python, SQLite, or any other prerequisite. Both t
 
 1. Open the latest GitHub Release.
 2. Choose one package:
-3. `ServerPlusExamPrep-Portable.exe` to run without installing.
-4. `ServerPlusExamPrep-Setup.exe` to install with the NSIS wizard.
-5. Launch `Server+ Exam Prep`.
+3. `MD102ExamPrep-Portable.exe` to run without installing.
+4. `MD102ExamPrep-Setup.exe` to install with the NSIS wizard.
+5. Launch `MD-102 Exam Prep`.
 
 ## Features
 
@@ -31,13 +31,13 @@ End users do not need Node.js, Python, SQLite, or any other prerequisite. Both t
 
 ## Official Exam Target
 
-CompTIA Server+ SK0-005 exam details from CompTIA:
+Microsoft MD-102: Endpoint Administrator exam details:
 
-- Exam series code: `SK0-005`
-- Number of questions: maximum of `90`
-- Length of test: `90 minutes`
+- Exam code: `MD-102`
+- Number of questions: maximum of `60`
+- Length of test: `120 minutes`
 
-Source: https://www.comptia.org/certifications/server
+Source: https://learn.microsoft.com/en-us/credentials/certifications/exams/md-102/
 
 ## Development
 
@@ -54,8 +54,8 @@ npm run build:win
 
 Output is written to `dist/` and includes:
 
-- `ServerPlusExamPrep-Portable.exe`
-- `ServerPlusExamPrep-Setup.exe`
+- `MD102ExamPrep-Portable.exe`
+- `MD102ExamPrep-Setup.exe`
 
 ## GitHub Actions
 

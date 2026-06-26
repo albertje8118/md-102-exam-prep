@@ -13,7 +13,12 @@ coverage/
 *.htm
 *_files/
 
+questions_sqlite.csv
 questions_duplicates.csv
+
 
 Thumbs.db
 .DS_Store
+
+questions.db
+desktop.ini

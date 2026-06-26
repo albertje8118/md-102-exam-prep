@@ -1,7 +1,7 @@
 {
-  "name": "server-plus-exam-prep",
-  "version": "1.1.5",
-  "description": "Electron exam preparation app for CompTIA Server+ questions",
+  "name": "md-102-exam-prep",
+  "version": "1.0.0",
+  "description": "Electron exam preparation app for Microsoft MD-102 Endpoint Administrator questions",
   "main": "src/main.js",
   "scripts": {
     "start": "electron .",
@@ -9,8 +9,8 @@
     "build:win": "electron-builder --win nsis portable --publish never"
   },
   "build": {
-    "appId": "com.alber.serverplus.examprep",
-    "productName": "Server+ Exam Prep",
+    "appId": "com.alber.md102.examprep",
+    "productName": "MD-102 Exam Prep",
     "directories": {
       "buildResources": "build"
     },
@@ -47,10 +47,11 @@
       "perMachine": false,
       "allowToChangeInstallationDirectory": true,
       "createDesktopShortcut": true,
-      "createStartMenuShortcut": true
+      "createStartMenuShortcut": true,
+      "artifactName": "MD102ExamPrep-Setup.exe"
     },
     "portable": {
-      "artifactName": "ServerPlusExamPrep-Portable.exe"
+      "artifactName": "MD102ExamPrep-Portable.exe"
     }
   },
   "dependencies": {

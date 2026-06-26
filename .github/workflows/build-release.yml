@@ -17,19 +17,11 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Setup Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
           node-version: 20
           cache: npm
-
-      - name: Patch targeted question rows
-        run: python patch_question_export.py
 
       - name: Install dependencies
         run: npm ci
@@ -43,8 +35,8 @@ jobs:
           New-Item -ItemType Directory -Force -Path release-assets | Out-Null
           $portable = Get-ChildItem dist -Filter "*.exe" | Where-Object { $_.Name -notlike "*Setup*" } | Sort-Object LastWriteTime -Descending | Select-Object -First 1
           $setup = Get-ChildItem dist -Filter "*Setup*.exe" | Sort-Object LastWriteTime -Descending | Select-Object -First 1
-          Copy-Item $portable.FullName release-assets\ServerPlusExamPrep-Portable.exe
-          Copy-Item $setup.FullName release-assets\ServerPlusExamPrep-Setup.exe
+          Copy-Item $portable.FullName release-assets\MD102ExamPrep-Portable.exe
+          Copy-Item $setup.FullName release-assets\MD102ExamPrep-Setup.exe
 
       - name: Upload Windows artifacts
         uses: actions/upload-artifact@v4
