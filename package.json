@@ -6,7 +6,8 @@
   "scripts": {
     "start": "electron .",
     "build": "electron-builder",
-    "build:win": "electron-builder --win nsis portable --publish never"
+    "build:win": "electron-builder --win nsis portable --publish never",
+    "build:mac": "electron-builder --mac dmg --publish never"
   },
   "build": {
     "appId": "com.alber.md102.examprep",
@@ -52,6 +53,15 @@
     },
     "portable": {
       "artifactName": "MD102ExamPrep-Portable.exe"
+    },
+    "mac": {
+      "target": [
+        "dmg"
+      ],
+      "category": "public.app-category.education"
+    },
+    "dmg": {
+      "artifactName": "MD102ExamPrep.dmg"
     }
   },
   "dependencies": {

@@ -9,8 +9,9 @@ Desktop Microsoft MD-102 Endpoint Administrator study app built with Electron. I
 
 | Package | Link |
 |---------|------|
-| Portable app | [Download MD102ExamPrep-Portable.exe](https://github.com/albertje8118/md-102-exam-prep/releases/latest/download/MD102ExamPrep-Portable.exe) |
-| Installer | [Download MD102ExamPrep-Setup.exe](https://github.com/albertje8118/md-102-exam-prep/releases/latest/download/MD102ExamPrep-Setup.exe) |
+| Windows portable | [Download MD102ExamPrep-Portable.exe](https://github.com/albertje8118/md-102-exam-prep/releases/latest/download/MD102ExamPrep-Portable.exe) |
+| Windows installer | [Download MD102ExamPrep-Setup.exe](https://github.com/albertje8118/md-102-exam-prep/releases/latest/download/MD102ExamPrep-Setup.exe) |
+| macOS disk image | [Download MD102ExamPrep.dmg](https://github.com/albertje8118/md-102-exam-prep/releases/latest/download/MD102ExamPrep.dmg) |
 
 End users do not need Node.js, Python, SQLite, or any other prerequisite. Both the portable build and the NSIS installer bundle the Electron runtime, the SQLite database, and extracted question images.
 
