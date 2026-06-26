@@ -1,6 +1,6 @@
 {
   "name": "md-102-exam-prep",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Electron exam preparation app for Microsoft MD-102 Endpoint Administrator questions",
   "main": "src/main.js",
   "scripts": {
